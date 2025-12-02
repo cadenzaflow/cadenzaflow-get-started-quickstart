@@ -43,7 +43,7 @@ public class ChargeCardWorker {
 					LOGGER.info("Charging credit card with an amount of '" + amount + "'€ for the item '" + item + "'...");
 					
 					try {
-						Desktop.getDesktop().browse(new URI("https://docs.camunda.org/get-started/quick-start/complete"));
+						Desktop.getDesktop().browse(new URI("https://docs.cadenzaflow.org/get-started/quick-start/complete"));
 					} catch (Exception e) {
 						e.printStackTrace();
 					}
