@@ -2,20 +2,20 @@
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 
-	<groupId>org.camunda.bpm.getstarted</groupId>
+	<groupId>org.cadenzaflow.bpm.getstarted</groupId>
 	<artifactId>charge-card-worker</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 
 	<properties>
-		<camunda.external-task-client.version>7.24.0</camunda.external-task-client.version>
+        <cadenzaflow.external-task-client.version>1.0.1</cadenzaflow.external-task-client.version>
 		<maven.compiler.source>11</maven.compiler.source>
 		<maven.compiler.target>11</maven.compiler.target>
 	</properties>
 	<dependencies>
 		<dependency>
-			<groupId>org.camunda.bpm</groupId>
-			<artifactId>camunda-external-task-client</artifactId>
-			<version>${camunda.external-task-client.version}</version>
+            <groupId>org.cadenzaflow.bpm</groupId>
+            <artifactId>cadenzaflow-external-task-client</artifactId>
+            <version>${cadenzaflow.external-task-client.version}</version>
 		</dependency>
 		<dependency>
 			<groupId>org.slf4j</groupId>
